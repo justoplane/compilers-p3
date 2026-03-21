@@ -8,6 +8,11 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="ProjectId" id="1pJm0B2Xh3PJdSxrMiSvWdhByju" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
   <component name="PropertiesComponent">
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
@@ -55,7 +60,29 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1614909341417</updated>
+      <workItem from="1614909346458" duration="1380000" />
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state width="1949" height="352" key="GridCell.Tab.0.bottom" timestamp="1614910794699">
+      <screen x="0" y="23" width="2560" height="1417" />
+    </state>
+    <state width="1949" height="352" key="GridCell.Tab.0.bottom/0.23.2560.1417@0.23.2560.1417" timestamp="1614910794699" />
+    <state width="1949" height="352" key="GridCell.Tab.0.center" timestamp="1614910794698">
+      <screen x="0" y="23" width="2560" height="1417" />
+    </state>
+    <state width="1949" height="352" key="GridCell.Tab.0.center/0.23.2560.1417@0.23.2560.1417" timestamp="1614910794698" />
+    <state width="1949" height="352" key="GridCell.Tab.0.left" timestamp="1614910794697">
+      <screen x="0" y="23" width="2560" height="1417" />
+    </state>
+    <state width="1949" height="352" key="GridCell.Tab.0.left/0.23.2560.1417@0.23.2560.1417" timestamp="1614910794697" />
+    <state width="1949" height="352" key="GridCell.Tab.0.right" timestamp="1614910794698">
+      <screen x="0" y="23" width="2560" height="1417" />
+    </state>
+    <state width="1949" height="352" key="GridCell.Tab.0.right/0.23.2560.1417@0.23.2560.1417" timestamp="1614910794698" />
   </component>
 </project>
